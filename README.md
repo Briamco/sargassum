@@ -40,7 +40,7 @@ flowchart LR
     SAT --> SIM
     OCEAN --> SIM
     SIM --> STORE["JobStore (SQLite + GeoJSON estricto)"]
-    UI -->|Polling GET /api/v1/predictions/{job_id}| API
+    UI -->|"Polling GET /api/v1/predictions/{job_id}"| API
 ```
 
 ## Estructura del proyecto
