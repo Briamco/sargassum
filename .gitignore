@@ -1,0 +1,28 @@
+# Secrets / local env
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime SQLite & GeoJSON outputs
+backend/data/jobs.db
+backend/data/jobs.db-*
+backend/data/coastline_cache.db
+backend/data/coastline_cache.db-*
+backend/data/geojson/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+npm-debug.log*
+
+# OS
+.DS_Store
